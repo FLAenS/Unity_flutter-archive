@@ -1,0 +1,13 @@
+[lL]ibrary/
+[bB]uild/
+Logs/
+UserSettings/
+obj/
+*.so
+**/symbols/
+*.so
+**/symbols/
+*.so
+**/symbols/
+[lL]ibrary/
+[bB]uild/
